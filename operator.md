@@ -38,6 +38,20 @@ to create a new app.
 > **Note:** As Allstar is developed, it may evolve the permissions needed or start
 > listening for webhooks, please follow along development in this repo.
 
+## Install the App
+
+Install the new app on your organization (the app's **Install App** page), and
+under **Repository access** make sure it can see your `.allstar` repository (or
+`.github`, if you keep the configuration there) and every repository you want
+Allstar to monitor. Choosing **All repositories** is the simplest way to do
+that.
+
+> **Note:** If the app cannot see the `.allstar` repository, GitHub answers
+> with a 404, and Allstar treats that as "no `.allstar` repository": it falls
+> back to `.github`, and then to the organization defaults, without reporting
+> an error. If your configuration seems to be ignored, check the app's
+> Repository access first.
+
 ## Get ID and key.
 
 See [the

@@ -215,6 +215,10 @@ Both run modes need them.
 Allstar reads its configuration from a repository named `.allstar` in your
 organization.
 
+The GitHub App you created must be installed on the organization with Repository
+access to this repository, as well as to every repository Allstar should
+monitor; see [Install the App](operator.md#install-the-app).
+
 The fastest way to create one is from the sample:
 
 1.  [Open the sample repository](https://github.com/ossf/dot-allstar-quickstart)
